@@ -1,0 +1,19 @@
+{
+  "name": "bitrise-step-validate-store-screenshots",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bitrise Step for validating store screenshot sets.",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/preflight.mjs --bundle --platform=node --target=node22 --format=cjs --outfile=dist/preflight.cjs"
+  },
+  "dependencies": {
+    "@grunersoftware/store-screenshot-specs": "0.1.0",
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
